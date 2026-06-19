@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>七夕情人節限定禮盒</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Microsoft JhengHei",sans-serif;
+}
+
+body{
+    background:#fff5f8;
+    color:#333;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+    url("https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#ff4f81;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-size:1.1rem;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e73c6f;
+    transform:translateY(-3px);
+}
+
+.section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h2{
+    font-size:2.5rem;
+    color:#ff4f81;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.price{
+    color:#ff4f81;
+    font-size:1.5rem;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.features{
+    background:#ffe7ef;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.feature{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.countdown{
+    text-align:center;
+    padding:80px 20px;
+    background:#ff4f81;
+    color:white;
+}
+
+.timer{
+    font-size:3rem;
+    margin-top:20px;
+    font-weight:bold;
+}
+
+.cta{
+    text-align:center;
+    padding:100px 20px;
+}
+
+footer{
+    background:#222;
+    color:#ccc;
+    text-align:center;
+    padding:25px;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>七夕限定浪漫禮盒</h1>
+        <p>把愛說出口，用最特別的禮物傳達心意</p>
+        <a href="#products" class="btn">立即選購</a>
+    </div>
+</section>
+
+<section class="section" id="products">
+    <div class="title">
+        <h2>熱銷商品</h2>
+    </div>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80">
+            <div class="card-content">
+                <h3>永恆玫瑰禮盒</h3>
+                <p>精選永生花搭配浪漫包裝。</p>
+                <div class="price">NT$1,280</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80">
+            <div class="card-content">
+                <h3>情侶對鍊</h3>
+                <p>客製化刻字，專屬於彼此的紀念。</p>
+                <div class="price">NT$2,080</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511385348-a52b4a160dc2?auto=format&fit=crop&w=800&q=80">
+            <div class="card-content">
+                <h3>甜蜜巧克力禮盒</h3>
+                <p>手工製作，濃郁香醇的幸福滋味。</p>
+                <div class="price">NT$880</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section features">
+    <div class="title">
+        <h2>為什麼選擇我們</h2>
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature">
+            <h3>🎁 精美包裝</h3>
+            <p>送禮體面，開箱即感動。</p>
+        </div>
+
+        <div class="feature">
+            <h3>🚚 快速配送</h3>
+            <p>全台宅配，準時送達。</p>
+        </div>
+
+        <div class="feature">
+            <h3>💖 客製化服務</h3>
+            <p>卡片、刻字皆可加購。</p>
+        </div>
+
+        <div class="feature">
+            <h3>⭐ 好評推薦</h3>
+            <p>超過萬名情侶共同見證。</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="countdown">
+    <h2>七夕優惠倒數</h2>
+    <div class="timer" id="timer">00天00時00分00秒</div>
+</section>
+
+<section class="cta">
+    <h2>讓今年七夕更難忘</h2>
+    <br>
+    <p>限時優惠，全館最高享 85 折</p>
+    <br><br>
+    <a href="#" class="btn">立即搶購</a>
+</section>
+
+<footer>
+    © 2026 七夕情人節限定活動 ｜ Love Gift Store
+</footer>
+
+<script>
+const endDate = new Date("2026-08-19 23:59:59");
+
+function updateTimer(){
+    const now = new Date();
+    const diff = endDate - now;
+
+    if(diff <= 0){
+        document.getElementById("timer").innerHTML = "活動已結束";
+        return;
+    }
+
+    const days = Math.floor(diff / (1000*60*60*24));
+    const hours = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+    const mins = Math.floor((diff%(1000*60*60))/(1000*60));
+    const secs = Math.floor((diff%(1000*60))/1000);
+
+    document.getElementById("timer").innerHTML =
+        `${days}天 ${hours}時 ${mins}分 ${secs}秒`;
+}
+
+setInterval(updateTimer,1000);
+updateTimer();
+</script>
+
+</body>
+</html>
